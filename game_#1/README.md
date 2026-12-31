@@ -4,4 +4,4 @@
 
 # 登場キャラクター
 ## シア
-![代替テキスト](シア画像/)
+![00_expression_sheet_reference.png](シア画像/00_expression_sheet_reference.png)
